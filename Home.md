@@ -1,6 +1,7 @@
 ## Welcome to the ToolKit wiki!
 ### Core:
-**Extends structure block/template limit from `32` to `512`**
+**Extends structure block/template limit from `32` to `512`**  
+**Extends structure blocks bounding box from 64\*64 to 128\*128**
 ### Commands:
 #### /tk devenv \<boolan>   
 > true
