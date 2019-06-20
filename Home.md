@@ -47,7 +47,7 @@
 > Counts ores in given radius ( 16x16 * int ) around the player in given dimensenion and prints in the chat how many of each  
 > ore there was in the radius, and its percentes of all ores in the that radius 
 > ``` 
-#### /tk removenoneores \<int>
+#### /tk clear \<int>
 > ```
 > Removes all vanilla blocks that isnt ores in given radius ( 16x16 * int ) around the player
 > ``` 
